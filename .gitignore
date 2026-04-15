@@ -1,0 +1,26 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente (senhas e credenciais)
+.env
+
+# Dataset (baixar separadamente via Kaggle)
+data/IOT-temp.csv
+data/*.csv
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache Streamlit
+.streamlit/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
